@@ -25,12 +25,9 @@
             "type": "string",
             "description": "What they bought, optional"
           },
-          "isSample": {
-            "type": "boolean",
-            "description": "true = placeholder, labelled as a sample on the website. Set to false only for a real review."
-          },
           "permission": {
             "type": "boolean",
+            "const": true,
             "description": "Confirms the customer agreed to be quoted"
           }
         },
@@ -39,7 +36,6 @@
           "place",
           "quote",
           "purchase",
-          "isSample",
           "permission"
         ],
         "additionalProperties": false
