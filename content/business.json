@@ -50,15 +50,15 @@
     },
     {
       "id": "delivery",
-      "title": "Local delivery",
-      "text": "Ask us about delivery to your home in and around Mydukur.",
-      "confirmed": false
+      "title": "Home delivery",
+      "text": "We deliver to your home. Message us to check your area.",
+      "confirmed": true
     },
     {
       "id": "after-sales",
-      "title": "After-sales assistance",
-      "text": "Come back to us if you need help after your purchase.",
-      "confirmed": false
+      "title": "After-sales help",
+      "text": "Need help after your purchase? Call or message us.",
+      "confirmed": true
     }
   ]
 }
