@@ -12,8 +12,11 @@ export function Testimonials() {
     return (
       <div className="flex flex-col items-start gap-6 rounded-3xl bg-electric-100 p-6 md:flex-row md:items-center md:justify-between md:p-10">
         <div className="max-w-2xl">
-          <h2 className="text-3xl leading-tight md:text-4xl">Bought something from us?</h2>
-          <p className="mt-3 text-lg">Tell us how it is working at home. Your feedback helps other families in {b.address.town} choose.</p>
+          <h2 className="text-3xl leading-tight md:text-4xl">10+ years of serving local homes</h2>
+          <p className="mt-3 text-lg">
+            Are you one of our customers? Tell us how your appliance is working. Your feedback helps other families in{" "}
+            {b.address.town} choose.
+          </p>
         </div>
         <WhatsAppLink message={message} className="shrink-0">
           Share your experience
