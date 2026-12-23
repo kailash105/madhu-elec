@@ -59,14 +59,15 @@ export function StoreLocation({ title = "Visit our store" }: { title?: string })
             <Navigation aria-hidden className="size-5" />
             Get Directions
           </a>
-          {b.map.placeUrl && (
+          {b.map.placeUrl && hasExactLocation(b) && (
             <a href={b.map.placeUrl} target="_blank" rel="noopener noreferrer" className={buttonClass("outline")}>
               View on Google Maps
             </a>
           )}
         </div>
         {!hasExactLocation(b) && (
-          <p className="mt-4 text-sm text-muted">The map shows {b.address.town} town. Message us for the exact showroom location.</p>
+          <p className="mt-4 text-sm text-muted">The map shows {b.address.town} town.{" "}
+            {b.map.placeUrl ? "Get Directions opens our exact location in Google Maps." : "Message us for the exact showroom location."}</p>
         )}
       </div>
       <iframe

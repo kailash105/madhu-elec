@@ -58,7 +58,7 @@ describe("content checks", () => {
     expect(parseContent({ ...raw, business: { ...business, whatsappNumber: "+91 98765" } }).errors.join()).toContain("digits only");
   });
   it("lists the missing WhatsApp number before launch", () => {
-    expect(launchChecklist(site).join()).toContain("whatsappNumber");
+    expect(launchChecklist({ ...site, business: { ...site.business, whatsappNumber: "" } }).join()).toContain("whatsappNumber");
     expect(launchChecklist({ ...site, business: { ...site.business, whatsappNumber: "910000000000" } }).join()).not.toContain("whatsappNumber");
   });
 });
@@ -137,6 +137,10 @@ describe("business details", () => {
     const json = storeJsonLd(blank, "https://x.test");
     expect(json).not.toHaveProperty("telephone");
     expect(json).not.toHaveProperty("openingHoursSpecification");
+  });
+  it("sends directions to the shop's listing when there are no coordinates", () => {
+    const map = { query: "", placeUrl: "https://maps.app.goo.gl/x", latitude: null, longitude: null };
+    expect(directionsUrl({ ...site.business, map })).toBe(map.placeUrl);
   });
   it("points the map at the coordinates when given", () => {
     const b: Business = { ...site.business, map: { query: "", placeUrl: "", latitude: 14.5, longitude: 78.5 } };

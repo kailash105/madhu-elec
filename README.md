@@ -28,7 +28,7 @@ This checks every content file and lists what the shop still has to supply. The 
 | `map.query` | The shop's name exactly as on Google Maps, plus the town. Or fill in `latitude` and `longitude` |
 | `siteUrl` | `https://your-domain.com` |
 | `serviceAreas` | Nearby places the shop confirms it serves |
-| `strengths` | Set `confirmed` to `true` only for services the shop offers. Delivery and after-sales are off for now |
+| `strengths` | Set `confirmed` to `true` only for services the shop offers. |
 
 ## Update the catalogue
 

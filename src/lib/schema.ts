@@ -224,7 +224,7 @@ export function launchChecklist({ business: b, products, testimonials, promotion
   if (!b.whatsappNumber) todo.push("business.json: whatsappNumber is empty, so enquiries are not addressed to the shop");
   if (!b.phoneNumber) todo.push("business.json: phoneNumber is empty");
   if (!b.address.street) todo.push("business.json: address.street is empty");
-  if (!b.map.query && !b.map.placeUrl && b.map.latitude === null)
+  if (!b.map.query && b.map.latitude === null)
     todo.push("business.json: the map shows the town, not the showroom (set map.query or map.latitude/longitude)");
   if (!b.hours.length) todo.push("business.json: hours are empty");
   if (!b.siteUrl) todo.push("business.json: siteUrl is empty (needed for search engines and link previews)");
