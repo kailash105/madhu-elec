@@ -1,17 +1,15 @@
 import { z } from "zod";
 
-const slug = z
-  .string()
-  .regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, "use lowercase letters, numbers and single hyphens");
+const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, "use lowercase letters, numbers and single hyphens");
 const text = z.string().trim().min(1, "cannot be empty");
 const isoDate = z.union([z.literal(""), z.iso.date("use the format YYYY-MM-DD")]);
 const url = z.union([z.literal(""), z.url("use a full link starting with https://")]);
-const imagePath = z
-  .string()
-  .regex(/^\/images\/.+\.(webp|jpe?g|png|avif)$/, "use a path such as /images/products/my-photo.webp");
+const imagePath = z.string().regex(/^\/images\/.+\.(webp|jpe?g|png|avif)$/, "use a path such as /images/products/my-photo.webp");
 const phone = z.union([
   z.literal(""),
-  z.string().regex(/^[1-9]\d{10,14}$/, "use digits only with country code, for example 91 then the 10-digit number, no + or spaces"),
+  z
+    .string()
+    .regex(/^[1-9]\d{10,14}$/, "use digits only with country code, for example 91 then the 10-digit number, no + or spaces"),
 ]);
 const time = z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/, "use 24-hour time such as 09:30");
 
@@ -139,13 +137,21 @@ export const promotionsSchema = z.strictObject({
 export const testimonialsSchema = z.strictObject({
   $schema: z.string().optional(),
   testimonials: z.array(
-    z.strictObject({
-      name: text,
-      place: z.string(),
-      quote: text,
-      purchase: z.string().describe("What they bought, optional"),
-      permission: z.literal(true).describe("Confirms the customer agreed to be quoted"),
-    }),
+    z
+      .strictObject({
+        name: text,
+        place: z.string(),
+        quote: text,
+        purchase: z.string().describe("What they bought, optional"),
+        isSample: z
+          .boolean()
+          .describe("true = placeholder, labelled as a sample on the website. Set to false only for a real review."),
+        permission: z.boolean().describe("Confirms the customer agreed to be quoted"),
+      })
+      .refine((t) => t.isSample || t.permission, {
+        path: ["permission"],
+        message: "a real review needs the customer's permission (set permission to true)",
+      }),
   ),
 });
 
@@ -231,6 +237,8 @@ export function launchChecklist({ business: b, products, testimonials, promotion
   const samples = products.filter((p) => p.isSample).length;
   if (samples) todo.push(`products.json: ${samples} of ${products.length} products are samples`);
   if (!promotions.some((p) => p.confirmed)) todo.push("promotions.json: no confirmed offers (optional)");
+  const sampleReviews = testimonials.filter((t) => t.isSample).length;
+  if (sampleReviews) todo.push(`testimonials.json: ${sampleReviews} of ${testimonials.length} reviews are samples`);
   if (!testimonials.length) todo.push("testimonials.json: no customer reviews yet (optional)");
   return todo;
 }

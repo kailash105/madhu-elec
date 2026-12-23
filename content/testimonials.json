@@ -1,4 +1,29 @@
 {
   "$schema": "./schemas/testimonials.schema.json",
-  "testimonials": []
+  "testimonials": [
+    {
+      "name": "Lakshmi",
+      "place": "",
+      "quote": "Good service and helpful staff.",
+      "purchase": "Refrigerator",
+      "isSample": true,
+      "permission": false
+    },
+    {
+      "name": "Venkatesh",
+      "place": "",
+      "quote": "Easy to choose the right TV. Happy with it.",
+      "purchase": "Television",
+      "isSample": true,
+      "permission": false
+    },
+    {
+      "name": "Srinivas",
+      "place": "",
+      "quote": "Fair price and quick delivery.",
+      "purchase": "Washing machine",
+      "isSample": true,
+      "permission": false
+    }
+  ]
 }

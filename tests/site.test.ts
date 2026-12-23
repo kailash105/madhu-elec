@@ -54,6 +54,12 @@ describe("content checks", () => {
     const twice = [products.products[0], products.products[0]];
     expect(parseContent({ ...raw, products: { products: twice } }).errors.join()).toContain("used twice");
   });
+  it("rejects a real review without the customer's permission", () => {
+    const review = { name: "A", place: "", quote: "Good", purchase: "", permission: false };
+    const errorsFor = (isSample: boolean) => parseContent({ ...raw, testimonials: { testimonials: [{ ...review, isSample }] } }).errors;
+    expect(errorsFor(false).join()).toContain("needs the customer's permission");
+    expect(errorsFor(true)).toEqual([]);
+  });
   it("rejects a badly formatted WhatsApp number", () => {
     expect(parseContent({ ...raw, business: { ...business, whatsappNumber: "+91 98765" } }).errors.join()).toContain("digits only");
   });

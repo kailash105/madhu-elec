@@ -8,8 +8,8 @@ import { WhatsAppIcon } from "./icons";
 
 export type Shop = { name: string; whatsappNumber: string };
 
-export function SampleTag() {
-  return <span className="rounded-md bg-amber-200 px-2 py-1 text-xs font-semibold text-navy-900">Sample product</span>;
+export function SampleTag({ children = "Sample product" }: { children?: string }) {
+  return <span className="rounded-md bg-amber-200 px-2 py-1 text-xs font-semibold text-navy-900">{children}</span>;
 }
 
 export function Availability({ value }: { value: Product["availability"] }) {
@@ -29,7 +29,15 @@ export function Availability({ value }: { value: Product["availability"] }) {
 }
 
 /** Works on both the server and the client, so the shop filters can reuse it. */
-export function ProductCard({ product: p, shop, headingLevel: H = "h3" }: { product: Product; shop: Shop; headingLevel?: "h2" | "h3" }) {
+export function ProductCard({
+  product: p,
+  shop,
+  headingLevel: H = "h3",
+}: {
+  product: Product;
+  shop: Shop;
+  headingLevel?: "h2" | "h3";
+}) {
   const price = shownPrice(p);
   return (
     <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white transition-shadow duration-300 hover:shadow-lift">
