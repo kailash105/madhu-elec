@@ -144,6 +144,7 @@ export const testimonialsSchema = z.strictObject({
       place: z.string(),
       quote: text,
       purchase: z.string().describe("What they bought, optional"),
+      rating: z.number().int().min(1).max(5).nullable().describe("Stars the customer gave, 1 to 5, or null"),
       permission: z.literal(true).describe("Confirms the customer agreed to be quoted"),
     }),
   ),

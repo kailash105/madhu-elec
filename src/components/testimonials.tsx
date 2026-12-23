@@ -1,4 +1,4 @@
-import { Quote } from "lucide-react";
+import { Star } from "lucide-react";
 import { site } from "@/lib/content";
 import { generalEnquiry } from "@/lib/links";
 import { SectionHeading, WhatsAppLink } from "./ui";
@@ -28,6 +28,7 @@ export function Testimonials() {
     <>
       <SectionHeading
         title="What our customers say"
+        text="10+ years of serving local homes."
         action={
           <WhatsAppLink look="outline" message={message}>
             Share your experience
@@ -38,8 +39,18 @@ export function Testimonials() {
         {testimonials.map((t) => (
           <li key={t.name + t.quote}>
             <figure className="flex h-full flex-col rounded-2xl border border-line bg-white p-6">
-              <Quote aria-hidden className="size-7 text-amber-500" />
-              <blockquote className="mt-3 text-lg">{t.quote}</blockquote>
+              {t.rating !== null && (
+                <div role="img" aria-label={`Rated ${t.rating} out of 5 stars`} className="mb-4 flex gap-1">
+                  {[1, 2, 3, 4, 5].map((n) => (
+                    <Star
+                      key={n}
+                      aria-hidden
+                      className={`size-5 ${n <= t.rating! ? "fill-amber-500 text-amber-500" : "text-line"}`}
+                    />
+                  ))}
+                </div>
+              )}
+              <blockquote className="text-lg">“{t.quote}”</blockquote>
               <figcaption className="mt-auto pt-5 text-muted">
                 <span className="block font-semibold text-navy-900">{t.name}</span>
                 {[t.purchase, t.place].filter(Boolean).join(", ")}
