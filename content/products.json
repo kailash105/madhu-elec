@@ -1,0 +1,1013 @@
+{
+  "$schema": "./schemas/products.schema.json",
+  "products": [
+    {
+      "slug": "sample-43-inch-4k-smart-tv",
+      "name": "43-inch 4K Smart LED TV",
+      "category": "televisions",
+      "brand": "Sample Brand A",
+      "model": "SAMPLE-TV-43",
+      "isSample": true,
+      "price": {
+        "amount": null,
+        "mrp": null,
+        "verified": false,
+        "verifiedOn": ""
+      },
+      "availability": "check-with-store",
+      "popularity": 98,
+      "featured": true,
+      "shortDescription": "A mid-size 4K screen for most living rooms.",
+      "description": "A 43-inch screen is a practical size for a living room or a large bedroom. 4K resolution keeps the picture sharp when you sit close, and smart features let you stream over Wi-Fi without a separate box.",
+      "highlights": [
+        "4K Ultra HD picture",
+        "Streams over Wi-Fi",
+        "Stand or wall mount"
+      ],
+      "specifications": [
+        {
+          "label": "Screen size",
+          "value": "43 inch (108 cm)"
+        },
+        {
+          "label": "Resolution",
+          "value": "4K Ultra HD, 3840 x 2160"
+        },
+        {
+          "label": "Panel",
+          "value": "LED"
+        },
+        {
+          "label": "Smart TV",
+          "value": "Yes, Wi-Fi"
+        },
+        {
+          "label": "HDMI ports",
+          "value": "3"
+        },
+        {
+          "label": "USB ports",
+          "value": "2"
+        },
+        {
+          "label": "Mounting",
+          "value": "Table stand or wall"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/tv-43-1.webp",
+          "alt": "43-inch 4K Smart LED TV, three-quarter view"
+        },
+        {
+          "src": "/images/products/tv-43-2.webp",
+          "alt": "43-inch 4K Smart LED TV, front view"
+        },
+        {
+          "src": "/images/products/tv-43-3.webp",
+          "alt": "43-inch 4K Smart LED TV, close-up"
+        }
+      ]
+    },
+    {
+      "slug": "sample-32-inch-hd-smart-tv",
+      "name": "32-inch HD Smart LED TV",
+      "category": "televisions",
+      "brand": "Sample Brand B",
+      "model": "SAMPLE-TV-32",
+      "isSample": true,
+      "price": {
+        "amount": null,
+        "mrp": null,
+        "verified": false,
+        "verifiedOn": ""
+      },
+      "availability": "check-with-store",
+      "popularity": 90,
+      "featured": false,
+      "shortDescription": "A compact smart TV for bedrooms and smaller halls.",
+      "description": "A 32-inch TV fits comfortably in a bedroom or a small hall. HD resolution is well matched to this size at normal viewing distance.",
+      "highlights": [
+        "Fits smaller rooms",
+        "Built-in Wi-Fi",
+        "Stand or wall mount"
+      ],
+      "specifications": [
+        {
+          "label": "Screen size",
+          "value": "32 inch (80 cm)"
+        },
+        {
+          "label": "Resolution",
+          "value": "HD Ready, 1366 x 768"
+        },
+        {
+          "label": "Panel",
+          "value": "LED"
+        },
+        {
+          "label": "Smart TV",
+          "value": "Yes, Wi-Fi"
+        },
+        {
+          "label": "HDMI ports",
+          "value": "2"
+        },
+        {
+          "label": "USB ports",
+          "value": "1"
+        },
+        {
+          "label": "Mounting",
+          "value": "Table stand or wall"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/tv-32-1.webp",
+          "alt": "32-inch HD Smart LED TV, three-quarter view"
+        },
+        {
+          "src": "/images/products/tv-32-2.webp",
+          "alt": "32-inch HD Smart LED TV, front view"
+        },
+        {
+          "src": "/images/products/tv-32-3.webp",
+          "alt": "32-inch HD Smart LED TV, close-up"
+        }
+      ]
+    },
+    {
+      "slug": "sample-55-inch-4k-qled-tv",
+      "name": "55-inch 4K QLED Smart TV",
+      "category": "televisions",
+      "brand": "Sample Brand C",
+      "model": "SAMPLE-TV-55",
+      "isSample": true,
+      "price": {
+        "amount": null,
+        "mrp": null,
+        "verified": false,
+        "verifiedOn": ""
+      },
+      "availability": "check-with-store",
+      "popularity": 76,
+      "featured": false,
+      "shortDescription": "A large, bright screen for a spacious hall.",
+      "description": "A 55-inch QLED screen suits a bigger hall where the family watches together. QLED panels hold their colour well in bright rooms.",
+      "highlights": [
+        "Big-screen viewing",
+        "Bright QLED panel",
+        "Slim centre stand"
+      ],
+      "specifications": [
+        {
+          "label": "Screen size",
+          "value": "55 inch (139 cm)"
+        },
+        {
+          "label": "Resolution",
+          "value": "4K Ultra HD, 3840 x 2160"
+        },
+        {
+          "label": "Panel",
+          "value": "QLED"
+        },
+        {
+          "label": "Smart TV",
+          "value": "Yes, Wi-Fi"
+        },
+        {
+          "label": "HDMI ports",
+          "value": "3"
+        },
+        {
+          "label": "USB ports",
+          "value": "2"
+        },
+        {
+          "label": "Mounting",
+          "value": "Centre stand or wall"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/tv-55-1.webp",
+          "alt": "55-inch 4K QLED Smart TV, three-quarter view"
+        },
+        {
+          "src": "/images/products/tv-55-2.webp",
+          "alt": "55-inch 4K QLED Smart TV, front view"
+        },
+        {
+          "src": "/images/products/tv-55-3.webp",
+          "alt": "55-inch 4K QLED Smart TV, close-up"
+        }
+      ]
+    },
+    {
+      "slug": "sample-260-litre-double-door-refrigerator",
+      "name": "260 L Double Door Refrigerator",
+      "category": "refrigerators",
+      "brand": "Sample Brand A",
+      "model": "SAMPLE-RF-260",
+      "isSample": true,
+      "price": {
+        "amount": null,
+        "mrp": null,
+        "verified": false,
+        "verifiedOn": ""
+      },
+      "availability": "check-with-store",
+      "popularity": 95,
+      "featured": true,
+      "shortDescription": "Separate freezer and frost-free cooling for a family of three or four.",
+      "description": "A double door refrigerator keeps the freezer separate, so the main compartment stays cold when you reach for ice. Frost-free cooling means no manual defrosting.",
+      "highlights": [
+        "Separate freezer",
+        "No manual defrosting",
+        "Glass shelves"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "260 litres"
+        },
+        {
+          "label": "Type",
+          "value": "Double door, top freezer"
+        },
+        {
+          "label": "Defrosting",
+          "value": "Frost free"
+        },
+        {
+          "label": "Compressor",
+          "value": "Inverter"
+        },
+        {
+          "label": "Shelves",
+          "value": "Toughened glass"
+        },
+        {
+          "label": "Finish",
+          "value": "Steel finish"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/fridge-double-1.webp",
+          "alt": "260 L Double Door Refrigerator, three-quarter view"
+        },
+        {
+          "src": "/images/products/fridge-double-2.webp",
+          "alt": "260 L Double Door Refrigerator, front view"
+        },
+        {
+          "src": "/images/products/fridge-double-3.webp",
+          "alt": "260 L Double Door Refrigerator, close-up"
+        }
+      ]
+    },
+    {
+      "slug": "sample-190-litre-single-door-refrigerator",
+      "name": "190 L Single Door Refrigerator",
+      "category": "refrigerators",
+      "brand": "Sample Brand B",
+      "model": "SAMPLE-RF-190",
+      "isSample": true,
+      "price": {
+        "amount": null,
+        "mrp": null,
+        "verified": false,
+        "verifiedOn": ""
+      },
+      "availability": "check-with-store",
+      "popularity": 92,
+      "featured": true,
+      "shortDescription": "A simple, compact fridge with a base drawer.",
+      "description": "A single door refrigerator takes little floor space and suits a couple or small family. The dry drawer at the base is handy for onions and potatoes.",
+      "highlights": [
+        "Compact footprint",
+        "Dry storage drawer",
+        "Toughened glass shelves"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "190 litres"
+        },
+        {
+          "label": "Type",
+          "value": "Single door"
+        },
+        {
+          "label": "Defrosting",
+          "value": "Direct cool"
+        },
+        {
+          "label": "Shelves",
+          "value": "Toughened glass"
+        },
+        {
+          "label": "Base drawer",
+          "value": "Yes"
+        },
+        {
+          "label": "Finish",
+          "value": "Blue floral"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/fridge-single-1.webp",
+          "alt": "190 L Single Door Refrigerator, three-quarter view"
+        },
+        {
+          "src": "/images/products/fridge-single-2.webp",
+          "alt": "190 L Single Door Refrigerator, front view"
+        },
+        {
+          "src": "/images/products/fridge-single-3.webp",
+          "alt": "190 L Single Door Refrigerator, close-up"
+        }
+      ]
+    },
+    {
+      "slug": "sample-560-litre-side-by-side-refrigerator",
+      "name": "560 L Side-by-Side Refrigerator",
+      "category": "refrigerators",
+      "brand": "Sample Brand D",
+      "model": "SAMPLE-RF-560",
+      "isSample": true,
+      "price": {
+        "amount": null,
+        "mrp": null,
+        "verified": false,
+        "verifiedOn": ""
+      },
+      "availability": "check-with-store",
+      "popularity": 60,
+      "featured": false,
+      "shortDescription": "Full-height fridge and freezer for large households.",
+      "description": "Side-by-side doors give you a full-height freezer next to a full-height fridge. It needs a wide space, so measure your kitchen and doorway first.",
+      "highlights": [
+        "Full-height freezer",
+        "Door water dispenser",
+        "Digital temperature display"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "560 litres"
+        },
+        {
+          "label": "Type",
+          "value": "Side by side"
+        },
+        {
+          "label": "Defrosting",
+          "value": "Frost free"
+        },
+        {
+          "label": "Compressor",
+          "value": "Inverter"
+        },
+        {
+          "label": "Water dispenser",
+          "value": "Yes"
+        },
+        {
+          "label": "Finish",
+          "value": "Graphite"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/fridge-side-1.webp",
+          "alt": "560 L Side-by-Side Refrigerator, three-quarter view"
+        },
+        {
+          "src": "/images/products/fridge-side-2.webp",
+          "alt": "560 L Side-by-Side Refrigerator, front view"
+        },
+        {
+          "src": "/images/products/fridge-side-3.webp",
+          "alt": "560 L Side-by-Side Refrigerator, close-up"
+        }
+      ]
+    },
+    {
+      "slug": "sample-7-kg-front-load-washing-machine",
+      "name": "7 kg Front Load Washing Machine",
+      "category": "washing-machines",
+      "brand": "Sample Brand C",
+      "model": "SAMPLE-WM-F70",
+      "isSample": true,
+      "price": {
+        "amount": null,
+        "mrp": null,
+        "verified": false,
+        "verifiedOn": ""
+      },
+      "availability": "check-with-store",
+      "popularity": 94,
+      "featured": true,
+      "shortDescription": "Fully automatic, with gentle washing and low water use.",
+      "description": "Front load machines tumble clothes instead of twisting them, which is gentler on fabric and uses less water. A good match for homes with steady water pressure.",
+      "highlights": [
+        "Gentle tumble wash",
+        "Inbuilt water heater",
+        "Uses less water"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "7 kg"
+        },
+        {
+          "label": "Type",
+          "value": "Front load, fully automatic"
+        },
+        {
+          "label": "Maximum spin",
+          "value": "1200 rpm"
+        },
+        {
+          "label": "Inbuilt heater",
+          "value": "Yes"
+        },
+        {
+          "label": "Drum",
+          "value": "Stainless steel"
+        },
+        {
+          "label": "Display",
+          "value": "Digital"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/washer-front-1.webp",
+          "alt": "7 kg Front Load Washing Machine, three-quarter view"
+        },
+        {
+          "src": "/images/products/washer-front-2.webp",
+          "alt": "7 kg Front Load Washing Machine, front view"
+        },
+        {
+          "src": "/images/products/washer-front-3.webp",
+          "alt": "7 kg Front Load Washing Machine, close-up"
+        }
+      ]
+    },
+    {
+      "slug": "sample-7-5-kg-top-load-washing-machine",
+      "name": "7.5 kg Top Load Washing Machine",
+      "category": "washing-machines",
+      "brand": "Sample Brand A",
+      "model": "SAMPLE-WM-T75",
+      "isSample": true,
+      "price": {
+        "amount": null,
+        "mrp": null,
+        "verified": false,
+        "verifiedOn": ""
+      },
+      "availability": "check-with-store",
+      "popularity": 88,
+      "featured": false,
+      "shortDescription": "Fully automatic, with easy loading from the top.",
+      "description": "Load from the top without bending, and add a forgotten shirt after the wash has started. The toughened glass lid closes softly.",
+      "highlights": [
+        "No bending to load",
+        "Add clothes mid-wash",
+        "Toughened glass lid"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "7.5 kg"
+        },
+        {
+          "label": "Type",
+          "value": "Top load, fully automatic"
+        },
+        {
+          "label": "Maximum spin",
+          "value": "700 rpm"
+        },
+        {
+          "label": "Drum",
+          "value": "Stainless steel"
+        },
+        {
+          "label": "Lid",
+          "value": "Toughened glass"
+        },
+        {
+          "label": "Display",
+          "value": "Digital"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/washer-top-1.webp",
+          "alt": "7.5 kg Top Load Washing Machine, three-quarter view"
+        },
+        {
+          "src": "/images/products/washer-top-2.webp",
+          "alt": "7.5 kg Top Load Washing Machine, front view"
+        },
+        {
+          "src": "/images/products/washer-top-3.webp",
+          "alt": "7.5 kg Top Load Washing Machine, close-up"
+        }
+      ]
+    },
+    {
+      "slug": "sample-8-kg-semi-automatic-washing-machine",
+      "name": "8 kg Semi-Automatic Washing Machine",
+      "category": "washing-machines",
+      "brand": "Sample Brand B",
+      "model": "SAMPLE-WM-S80",
+      "isSample": true,
+      "price": {
+        "amount": null,
+        "mrp": null,
+        "verified": false,
+        "verifiedOn": ""
+      },
+      "availability": "check-with-store",
+      "popularity": 86,
+      "featured": false,
+      "shortDescription": "Separate wash and spin tubs with simple controls.",
+      "description": "A semi-automatic machine lets you fill by bucket or hose, so it works even when running water is limited. Move clothes to the second tub to spin.",
+      "highlights": [
+        "Works with bucket filling",
+        "Separate spin tub",
+        "Simple knob controls"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "8 kg"
+        },
+        {
+          "label": "Type",
+          "value": "Semi-automatic, twin tub"
+        },
+        {
+          "label": "Maximum spin",
+          "value": "1300 rpm"
+        },
+        {
+          "label": "Controls",
+          "value": "4 rotary knobs"
+        },
+        {
+          "label": "Body",
+          "value": "Rust-resistant plastic"
+        },
+        {
+          "label": "Lids",
+          "value": "Transparent maroon"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/washer-semi-1.webp",
+          "alt": "8 kg Semi-Automatic Washing Machine, three-quarter view"
+        },
+        {
+          "src": "/images/products/washer-semi-2.webp",
+          "alt": "8 kg Semi-Automatic Washing Machine, front view"
+        },
+        {
+          "src": "/images/products/washer-semi-3.webp",
+          "alt": "8 kg Semi-Automatic Washing Machine, close-up"
+        }
+      ]
+    },
+    {
+      "slug": "sample-1200-mm-ceiling-fan",
+      "name": "1200 mm Ceiling Fan",
+      "category": "fans",
+      "brand": "Sample Brand D",
+      "model": "SAMPLE-FN-C12",
+      "isSample": true,
+      "price": {
+        "amount": null,
+        "mrp": null,
+        "verified": false,
+        "verifiedOn": ""
+      },
+      "availability": "check-with-store",
+      "popularity": 91,
+      "featured": true,
+      "shortDescription": "A three-blade ceiling fan in brown with brass-tone trim.",
+      "description": "The standard 1200 mm sweep covers most bedrooms and halls. Brown and brass-tone finishes sit well with wooden doors and furniture.",
+      "highlights": [
+        "For bedrooms and halls",
+        "Low 50 W power use",
+        "Easy-clean blades"
+      ],
+      "specifications": [
+        {
+          "label": "Sweep",
+          "value": "1200 mm"
+        },
+        {
+          "label": "Blades",
+          "value": "3"
+        },
+        {
+          "label": "Speed",
+          "value": "350 rpm"
+        },
+        {
+          "label": "Power",
+          "value": "50 W"
+        },
+        {
+          "label": "Finish",
+          "value": "Brown and brass tone"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/fan-ceiling-1.webp",
+          "alt": "1200 mm Ceiling Fan, three-quarter view"
+        },
+        {
+          "src": "/images/products/fan-ceiling-2.webp",
+          "alt": "1200 mm Ceiling Fan, front view"
+        },
+        {
+          "src": "/images/products/fan-ceiling-3.webp",
+          "alt": "1200 mm Ceiling Fan, close-up"
+        }
+      ]
+    },
+    {
+      "slug": "sample-400-mm-pedestal-fan",
+      "name": "400 mm Pedestal Fan",
+      "category": "fans",
+      "brand": "Sample Brand C",
+      "model": "SAMPLE-FN-P40",
+      "isSample": true,
+      "price": {
+        "amount": null,
+        "mrp": null,
+        "verified": false,
+        "verifiedOn": ""
+      },
+      "availability": "check-with-store",
+      "popularity": 80,
+      "featured": false,
+      "shortDescription": "Height-adjustable, moves wherever you need air.",
+      "description": "Move it from the hall to the bedroom, or outside in the evening. Height adjusts and the head swings from side to side.",
+      "highlights": [
+        "Adjustable height",
+        "Side-to-side swing",
+        "Easy to move"
+      ],
+      "specifications": [
+        {
+          "label": "Sweep",
+          "value": "400 mm"
+        },
+        {
+          "label": "Blades",
+          "value": "5"
+        },
+        {
+          "label": "Speed settings",
+          "value": "3"
+        },
+        {
+          "label": "Oscillation",
+          "value": "Yes"
+        },
+        {
+          "label": "Height",
+          "value": "Adjustable"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/fan-pedestal-1.webp",
+          "alt": "400 mm Pedestal Fan, three-quarter view"
+        },
+        {
+          "src": "/images/products/fan-pedestal-2.webp",
+          "alt": "400 mm Pedestal Fan, front view"
+        },
+        {
+          "src": "/images/products/fan-pedestal-3.webp",
+          "alt": "400 mm Pedestal Fan, close-up"
+        }
+      ]
+    },
+    {
+      "slug": "sample-400-mm-table-fan",
+      "name": "400 mm Table Fan",
+      "category": "fans",
+      "brand": "Sample Brand A",
+      "model": "SAMPLE-FN-T40",
+      "isSample": true,
+      "price": {
+        "amount": null,
+        "mrp": null,
+        "verified": false,
+        "verifiedOn": ""
+      },
+      "availability": "check-with-store",
+      "popularity": 74,
+      "featured": false,
+      "shortDescription": "A portable fan for desks, shops and small rooms.",
+      "description": "A table fan puts air exactly where you sit. Useful on a study desk, a shop counter or beside the bed.",
+      "highlights": [
+        "Three speeds",
+        "Side-to-side swing",
+        "Weighted, stable base"
+      ],
+      "specifications": [
+        {
+          "label": "Sweep",
+          "value": "400 mm"
+        },
+        {
+          "label": "Blades",
+          "value": "5"
+        },
+        {
+          "label": "Speed settings",
+          "value": "3"
+        },
+        {
+          "label": "Oscillation",
+          "value": "Yes"
+        },
+        {
+          "label": "Finish",
+          "value": "Charcoal and orange"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/fan-table-1.webp",
+          "alt": "400 mm Table Fan, three-quarter view"
+        },
+        {
+          "src": "/images/products/fan-table-2.webp",
+          "alt": "400 mm Table Fan, front view"
+        },
+        {
+          "src": "/images/products/fan-table-3.webp",
+          "alt": "400 mm Table Fan, close-up"
+        }
+      ]
+    },
+    {
+      "slug": "sample-750-w-mixer-grinder",
+      "name": "750 W Mixer Grinder, 3 Jars",
+      "category": "kitchen-appliances",
+      "brand": "Sample Brand B",
+      "model": "SAMPLE-KA-M75",
+      "isSample": true,
+      "price": {
+        "amount": null,
+        "mrp": null,
+        "verified": false,
+        "verifiedOn": ""
+      },
+      "availability": "check-with-store",
+      "popularity": 97,
+      "featured": true,
+      "shortDescription": "Three steel jars for batter, masala and chutney.",
+      "description": "A 750 W motor handles idli and dosa batter as well as dry masalas. Three stainless steel jars cover wet grinding, dry grinding and chutney.",
+      "highlights": [
+        "Three steel jars",
+        "Handles batter and masala",
+        "Overload protection"
+      ],
+      "specifications": [
+        {
+          "label": "Motor",
+          "value": "750 W"
+        },
+        {
+          "label": "Jars",
+          "value": "3, stainless steel"
+        },
+        {
+          "label": "Speed settings",
+          "value": "3 plus pulse"
+        },
+        {
+          "label": "Overload protection",
+          "value": "Yes"
+        },
+        {
+          "label": "Body",
+          "value": "ABS plastic, red"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/mixer-1.webp",
+          "alt": "750 W Mixer Grinder, 3 Jars, three-quarter view"
+        },
+        {
+          "src": "/images/products/mixer-2.webp",
+          "alt": "750 W Mixer Grinder, 3 Jars, front view"
+        },
+        {
+          "src": "/images/products/mixer-3.webp",
+          "alt": "750 W Mixer Grinder, 3 Jars, close-up"
+        }
+      ]
+    },
+    {
+      "slug": "sample-3-burner-glass-top-gas-stove",
+      "name": "3 Burner Glass Top Gas Stove",
+      "category": "kitchen-appliances",
+      "brand": "Sample Brand D",
+      "model": "SAMPLE-KA-G30",
+      "isSample": true,
+      "price": {
+        "amount": null,
+        "mrp": null,
+        "verified": false,
+        "verifiedOn": ""
+      },
+      "availability": "check-with-store",
+      "popularity": 84,
+      "featured": true,
+      "shortDescription": "Brass burners on an easy-wipe glass top.",
+      "description": "Three brass burners let you cook rice, curry and chapati at the same time. The toughened glass top wipes clean in seconds.",
+      "highlights": [
+        "Three brass burners",
+        "Easy-wipe glass",
+        "Sturdy pan supports"
+      ],
+      "specifications": [
+        {
+          "label": "Burners",
+          "value": "3, brass"
+        },
+        {
+          "label": "Top",
+          "value": "Toughened glass"
+        },
+        {
+          "label": "Ignition",
+          "value": "Manual"
+        },
+        {
+          "label": "Pan supports",
+          "value": "Powder-coated steel"
+        },
+        {
+          "label": "Fuel",
+          "value": "LPG"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/stove-1.webp",
+          "alt": "3 Burner Glass Top Gas Stove, three-quarter view"
+        },
+        {
+          "src": "/images/products/stove-2.webp",
+          "alt": "3 Burner Glass Top Gas Stove, front view"
+        },
+        {
+          "src": "/images/products/stove-3.webp",
+          "alt": "3 Burner Glass Top Gas Stove, close-up"
+        }
+      ]
+    },
+    {
+      "slug": "sample-1800-w-induction-cooktop",
+      "name": "1800 W Induction Cooktop",
+      "category": "kitchen-appliances",
+      "brand": "Sample Brand A",
+      "model": "SAMPLE-KA-I18",
+      "isSample": true,
+      "price": {
+        "amount": null,
+        "mrp": null,
+        "verified": false,
+        "verifiedOn": ""
+      },
+      "availability": "check-with-store",
+      "popularity": 82,
+      "featured": false,
+      "shortDescription": "Fast, flame-free cooking with touch controls.",
+      "description": "Induction heats the vessel directly, so the kitchen stays cooler. It needs vessels with a flat magnetic base.",
+      "highlights": [
+        "No open flame",
+        "Touch controls",
+        "Inbuilt timer"
+      ],
+      "specifications": [
+        {
+          "label": "Power",
+          "value": "1800 W"
+        },
+        {
+          "label": "Controls",
+          "value": "Touch"
+        },
+        {
+          "label": "Surface",
+          "value": "Glass"
+        },
+        {
+          "label": "Timer",
+          "value": "Yes"
+        },
+        {
+          "label": "Vessels",
+          "value": "Flat magnetic base only"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/induction-1.webp",
+          "alt": "1800 W Induction Cooktop, three-quarter view"
+        },
+        {
+          "src": "/images/products/induction-2.webp",
+          "alt": "1800 W Induction Cooktop, front view"
+        },
+        {
+          "src": "/images/products/induction-3.webp",
+          "alt": "1800 W Induction Cooktop, close-up"
+        }
+      ]
+    },
+    {
+      "slug": "sample-1-5-litre-electric-kettle",
+      "name": "1.5 L Electric Kettle",
+      "category": "kitchen-appliances",
+      "brand": "Sample Brand C",
+      "model": "SAMPLE-KA-K15",
+      "isSample": true,
+      "price": {
+        "amount": null,
+        "mrp": null,
+        "verified": false,
+        "verifiedOn": ""
+      },
+      "availability": "check-with-store",
+      "popularity": 78,
+      "featured": true,
+      "shortDescription": "Boils water quickly and switches itself off.",
+      "description": "Boil water for tea or coffee without lighting the stove. The kettle lifts off its base for pouring and switches off when the water boils.",
+      "highlights": [
+        "Switches off by itself",
+        "Cordless pouring",
+        "Stainless steel body"
+      ],
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "1.5 litres"
+        },
+        {
+          "label": "Power",
+          "value": "1500 W"
+        },
+        {
+          "label": "Body",
+          "value": "Stainless steel"
+        },
+        {
+          "label": "Auto shut-off",
+          "value": "Yes"
+        },
+        {
+          "label": "Base",
+          "value": "Cordless, 360 degrees"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/kettle-1.webp",
+          "alt": "1.5 L Electric Kettle, three-quarter view"
+        },
+        {
+          "src": "/images/products/kettle-2.webp",
+          "alt": "1.5 L Electric Kettle, front view"
+        },
+        {
+          "src": "/images/products/kettle-3.webp",
+          "alt": "1.5 L Electric Kettle, close-up"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), var(--font-telugu), system-ui, sans-serif;
+  --font-display: var(--font-poppins), var(--font-telugu), system-ui, sans-serif;
+}
+
+@theme {
+  --color-navy-950: #081431;
+  --color-navy-900: #0d1e4a;
+  --color-navy-800: #15295f;
+  --color-navy-700: #243c7c;
+  --color-electric-700: #1546d1;
+  --color-electric-600: #1f5eff;
+  --color-electric-300: #9dbcff;
+  --color-electric-100: #e1eaff;
+  --color-amber-500: #ffab2e;
+  --color-amber-200: #ffe1ad;
+  --color-amber-100: #fff3dc;
+  --color-chat: #0b7a3e;
+  --color-chat-dark: #086332;
+  --color-ink: #14203f;
+  --color-muted: #55617f;
+  --color-line: #dbe2f0;
+  --color-mist: #f2f5fb;
+
+  --shadow-card: 0 1px 2px rgb(13 30 74 / 0.05), 0 8px 24px -12px rgb(13 30 74 / 0.18);
+  --shadow-lift: 0 2px 4px rgb(13 30 74 / 0.06), 0 18px 36px -16px rgb(13 30 74 / 0.32);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display font-semibold text-balance text-navy-900;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-electric-600);
+    outline-offset: 2px;
+  }
+  .on-dark :focus-visible,
+  .on-dark:focus-visible {
+    outline-color: var(--color-amber-500);
+  }
+  button:not(:disabled),
+  summary,
+  label:has(input[type="checkbox"]:not(:disabled)) {
+    cursor: pointer;
+  }
+  ::selection {
+    background: var(--color-amber-200);
+  }
+}
+
+@utility wrap {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 2.5rem);
+}
+
+@utility section {
+  padding-block: clamp(3.5rem, 7vw, 6rem);
+}
+
+@utility field {
+  width: 100%;
+  min-height: 3rem;
+  border-radius: 0.75rem;
+  border: 1px solid #aab6d0;
+  background: white;
+  padding: 0.625rem 0.875rem;
+  font-size: 1rem;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    translate: 0 14px;
+  }
+}
+
+@utility rise {
+  animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

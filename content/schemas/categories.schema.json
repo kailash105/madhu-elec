@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "categories": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "singular": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "image": {
+            "type": "string",
+            "pattern": "^\\/images\\/.+\\.(webp|jpe?g|png|avif)$"
+          },
+          "imageAlt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "seoTitle": {
+            "type": "string",
+            "minLength": 1
+          },
+          "seoDescription": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 170
+          },
+          "buyingTip": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "slug",
+          "name",
+          "singular",
+          "summary",
+          "image",
+          "imageAlt",
+          "seoTitle",
+          "seoDescription",
+          "buyingTip"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "categories"
+  ],
+  "additionalProperties": false
+}

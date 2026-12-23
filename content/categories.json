@@ -1,0 +1,60 @@
+{
+  "$schema": "./schemas/categories.schema.json",
+  "categories": [
+    {
+      "slug": "televisions",
+      "name": "Televisions",
+      "singular": "television",
+      "summary": "Smart LED and 4K screens for bedrooms, living rooms and halls.",
+      "image": "/images/categories/televisions.webp",
+      "imageAlt": "Large 4K smart television on a steel stand",
+      "seoTitle": "TV Showroom in Mydukur: Smart LED & 4K TVs",
+      "seoDescription": "Compare smart LED and 4K televisions at Madhu Electronics & Home Needs, a TV showroom in Mydukur. Ask for price and availability on WhatsApp.",
+      "buyingTip": "Measure from your sofa to the wall. Around 1.2 to 1.5 times the screen size is a comfortable distance for a 4K TV, so a 43-inch screen suits a seat about 1.3 to 1.6 metres away or further."
+    },
+    {
+      "slug": "refrigerators",
+      "name": "Refrigerators",
+      "singular": "refrigerator",
+      "summary": "Single door, double door and side-by-side models.",
+      "image": "/images/categories/refrigerators.webp",
+      "imageAlt": "Blue single door refrigerator with a floral pattern",
+      "seoTitle": "Refrigerator Dealers in Mydukur: Single & Double Door",
+      "seoDescription": "Looking for refrigerator dealers in Mydukur? See single door, double door and side-by-side fridges and ask Madhu Electronics for today's price.",
+      "buyingTip": "Measure the doorway as well as the kitchen corner, and leave a few centimetres behind and beside the fridge for air to move. The product manual gives the exact clearance."
+    },
+    {
+      "slug": "washing-machines",
+      "name": "Washing Machines",
+      "singular": "washing machine",
+      "summary": "Front load, top load and semi-automatic.",
+      "image": "/images/categories/washing-machines.webp",
+      "imageAlt": "White front load washing machine with a digital display",
+      "seoTitle": "Washing Machine Shop in Mydukur: Front & Top Load",
+      "seoDescription": "Front load, top load and semi-automatic washing machines at a local shop in Mydukur. Compare types and ask for price and availability on WhatsApp.",
+      "buyingTip": "Think about your water supply first. If tap pressure is low or comes only at certain hours, ask us which machines can cope before you decide on a type."
+    },
+    {
+      "slug": "fans",
+      "name": "Fans",
+      "singular": "fan",
+      "summary": "Ceiling, pedestal and table fans.",
+      "image": "/images/categories/fans.webp",
+      "imageAlt": "Table fan with orange blades",
+      "seoTitle": "Ceiling, Pedestal & Table Fans in Mydukur",
+      "seoDescription": "Ceiling, pedestal and table fans for homes and shops around Mydukur. See the types available and enquire with Madhu Electronics on WhatsApp.",
+      "buyingTip": "Sweep is the width the blades cover. A 1200 mm ceiling fan is the usual choice for a bedroom or hall; larger rooms often do better with two fans than one."
+    },
+    {
+      "slug": "kitchen-appliances",
+      "name": "Kitchen Appliances",
+      "singular": "kitchen appliance",
+      "summary": "Mixer grinders, stoves, induction cooktops and kettles.",
+      "image": "/images/categories/kitchen-appliances.webp",
+      "imageAlt": "Red mixer grinder with three steel jars",
+      "seoTitle": "Kitchen Appliances in Mydukur: Mixers, Stoves & More",
+      "seoDescription": "Mixer grinders, gas stoves, induction cooktops and kettles in Mydukur. Browse kitchen appliances and enquire with Madhu Electronics on WhatsApp.",
+      "buyingTip": "For induction cooking, your vessels need a flat, magnetic base. If a fridge magnet sticks firmly to the bottom, the vessel will usually work."
+    }
+  ]
+}

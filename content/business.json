@@ -1,0 +1,64 @@
+{
+  "$schema": "./schemas/business.schema.json",
+  "name": "Madhu Electronics & Home Needs",
+  "nameTelugu": "మధు ఎలక్ట్రానిక్స్ & హోమ్ నీడ్స్",
+  "siteUrl": "",
+  "whatsappNumber": "",
+  "phoneNumber": "",
+  "email": "",
+  "address": {
+    "street": "",
+    "town": "Mydukur",
+    "state": "Andhra Pradesh",
+    "postalCode": "",
+    "country": "India"
+  },
+  "map": {
+    "query": "",
+    "placeUrl": "",
+    "latitude": null,
+    "longitude": null
+  },
+  "hours": [],
+  "hoursNote": "",
+  "serviceAreas": [],
+  "socialLinks": [],
+  "strengths": [
+    {
+      "id": "local",
+      "title": "A trusted local retailer",
+      "text": "A Mydukur showroom, run by people you can walk in and talk to.",
+      "confirmed": true
+    },
+    {
+      "id": "quality",
+      "title": "Quality products from established brands",
+      "text": "Appliances picked for everyday use in homes around Mydukur.",
+      "confirmed": true
+    },
+    {
+      "id": "pricing",
+      "title": "Competitive pricing",
+      "text": "Ask for the current price on any model before you travel.",
+      "confirmed": true
+    },
+    {
+      "id": "assistance",
+      "title": "Personal help choosing",
+      "text": "Tell us your room, family size and budget. We will help you narrow it down.",
+      "confirmed": true
+    },
+    {
+      "id": "delivery",
+      "title": "Local delivery",
+      "text": "Ask us about delivery to your home in and around Mydukur.",
+      "confirmed": false
+    },
+    {
+      "id": "after-sales",
+      "title": "After-sales assistance",
+      "text": "Come back to us if you need help after your purchase.",
+      "confirmed": false
+    }
+  ]
+}
