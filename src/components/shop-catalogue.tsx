@@ -230,9 +230,16 @@ export function CatalogueView({
 export function ShopCatalogue(props: Props) {
   const params = useSearchParams();
   const pathname = usePathname();
+  const fromUrl = filtersFromParams(params);
+  const current = filtersToQuery(fromUrl);
+  // The URL catches up a moment after each change. Until it does, show and build on the latest choice.
+  const [pending, setPending] = useState<{ filters: Filters; query: string } | null>(null);
+  if (pending?.query === current) setPending(null);
+
   const onChange = (next: Filters) => {
     const query = filtersToQuery(next);
+    setPending({ filters: next, query });
     window.history.replaceState(null, "", query ? `${pathname}?${query}` : pathname);
   };
-  return <CatalogueView {...props} filters={filtersFromParams(params)} onChange={onChange} />;
+  return <CatalogueView {...props} filters={pending?.filters ?? fromUrl} onChange={onChange} />;
 }

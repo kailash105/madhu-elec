@@ -58,6 +58,8 @@ export function mapEmbedUrl(b: Business) {
   return `https://www.google.com/maps?q=${encodeURIComponent(mapTarget(b))}&z=${hasExactLocation(b) ? 17 : 14}&output=embed`;
 }
 
+/** Without exact coordinates, the shop's own listing is the only link that reaches the right door. */
 export function directionsUrl(b: Business) {
+  if (!hasExactLocation(b) && b.map.placeUrl) return b.map.placeUrl;
   return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(mapTarget(b))}`;
 }
