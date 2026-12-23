@@ -1,0 +1,60 @@
+{
+  "$schema": "./schemas/promotions.schema.json",
+  "promotions": [
+    {
+      "id": "festival",
+      "type": "Festival offers",
+      "confirmed": false,
+      "question": "Is there a festival offer running?",
+      "title": "",
+      "description": "",
+      "terms": "",
+      "validFrom": "",
+      "validUntil": ""
+    },
+    {
+      "id": "weekend",
+      "type": "Weekend deals",
+      "confirmed": false,
+      "question": "Are there any deals this weekend?",
+      "title": "",
+      "description": "",
+      "terms": "",
+      "validFrom": "",
+      "validUntil": ""
+    },
+    {
+      "id": "exchange",
+      "type": "Exchange offers",
+      "confirmed": false,
+      "question": "Can I exchange my old appliance?",
+      "title": "",
+      "description": "",
+      "terms": "",
+      "validFrom": "",
+      "validUntil": ""
+    },
+    {
+      "id": "bundles",
+      "type": "Appliance bundles",
+      "confirmed": false,
+      "question": "Is there a price for buying appliances together?",
+      "title": "",
+      "description": "",
+      "terms": "",
+      "validFrom": "",
+      "validUntil": ""
+    },
+    {
+      "id": "emi",
+      "type": "EMI",
+      "confirmed": false,
+      "question": "Is EMI available on the model I want?",
+      "title": "",
+      "description": "",
+      "terms": "",
+      "validFrom": "",
+      "validUntil": ""
+    }
+  ]
+}

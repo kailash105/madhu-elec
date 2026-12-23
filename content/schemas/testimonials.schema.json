@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "testimonials": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "place": {
+            "type": "string"
+          },
+          "quote": {
+            "type": "string",
+            "minLength": 1
+          },
+          "purchase": {
+            "type": "string",
+            "description": "What they bought, optional"
+          },
+          "permission": {
+            "type": "boolean",
+            "const": true,
+            "description": "Confirms the customer agreed to be quoted"
+          }
+        },
+        "required": [
+          "name",
+          "place",
+          "quote",
+          "purchase",
+          "permission"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "testimonials"
+  ],
+  "additionalProperties": false
+}
