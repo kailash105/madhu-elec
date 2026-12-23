@@ -54,7 +54,7 @@ Photos are resized to 1200 x 1200 and converted to WebP. Changes go live when th
 
 - `content/categories.json`: add or edit categories. Menus, filters and pages follow automatically.
 - `content/promotions.json`: an offer is advertised only when `confirmed` is `true`, between its two dates (India time, updated hourly). Until then it appears as a question customers can ask.
-- `content/testimonials.json`: `{ "name": "", "place": "", "quote": "", "purchase": "", "permission": true }`. Add only genuine reviews, with the customer's permission.
+- `content/testimonials.json`: `{ "name": "", "place": "", "quote": "", "purchase": "", "rating": 5, "permission": true }`. Add only genuine reviews, with the customer's permission.
 
 A build stops with a plain explanation if a content file has a mistake, so a typo cannot break the live site.
 

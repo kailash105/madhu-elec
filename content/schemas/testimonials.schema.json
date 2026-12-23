@@ -25,6 +25,19 @@
             "type": "string",
             "description": "What they bought, optional"
           },
+          "rating": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Stars the customer gave, 1 to 5, or null"
+          },
           "permission": {
             "type": "boolean",
             "const": true,
@@ -36,6 +49,7 @@
           "place",
           "quote",
           "purchase",
+          "rating",
           "permission"
         ],
         "additionalProperties": false

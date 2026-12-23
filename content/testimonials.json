@@ -1,4 +1,29 @@
 {
   "$schema": "./schemas/testimonials.schema.json",
-  "testimonials": []
+  "testimonials": [
+    {
+      "name": "Suresh",
+      "place": "",
+      "quote": "We purchased TVs, refrigerators, and washing machines together for our new home at a very reasonable price. The hospitality was exceptional. The team patiently explained how to use each appliance and provided free installation. Highly recommended!",
+      "purchase": "",
+      "rating": 5,
+      "permission": true
+    },
+    {
+      "name": "Srinivas Reddy",
+      "place": "",
+      "quote": "The owner responded quickly when we faced a repair issue. Really appreciated the prompt service and customer support.",
+      "purchase": "",
+      "rating": 5,
+      "permission": true
+    },
+    {
+      "name": "Lalitha",
+      "place": "",
+      "quote": "We travelled over 10 km to visit this store, and the experience was absolutely worth it. Our order was delivered to our doorstep even before the expected time. Excellent service!",
+      "purchase": "",
+      "rating": 5,
+      "permission": true
+    }
+  ]
 }
